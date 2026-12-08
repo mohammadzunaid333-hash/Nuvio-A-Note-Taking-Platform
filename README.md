@@ -28,6 +28,25 @@
 </p>
 
 ---
+⚡ NUVIO — AI-Powered Notes, Reimagined.
+
+<p align="center">
+  <img src="assets/nuvio-banner.png" alt="NUVIO Project Banner" width="100%" />
+</p><h3 align="center">
+  🧠 Think Better. Organize Smarter. Create Without Limits.
+</h3><p align="center">
+  A modern AI-powered note-taking experience designed to transform the way you capture ideas, organize knowledge, and manage information.
+</p><p align="center">
+  <a href="https://nuvio-note-taking-platform.ai.studio">
+    <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Visit_NUVIO-000000?style=for-the-badge" alt="Live Demo" />
+  </a>
+</p><p align="center">
+  🌐 **Live Website:** https://nuvio-note-taking-platform.ai.studio
+</p><p align="center">
+  <img src="https://img.shields.io/badge/Project-NUVIO-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Category-AI%20Product-333333?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Development-555555?style=for-the-badge" />
+</p>--
 
 # 🌌 01. What is NUVIO?
 
