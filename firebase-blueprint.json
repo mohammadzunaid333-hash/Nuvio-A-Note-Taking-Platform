@@ -1,0 +1,44 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "User account profile and authentication metadata",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "description": "Firebase Auth UID" },
+        "name": { "type": "string", "description": "Display name" },
+        "email": { "type": "string", "description": "Email address" },
+        "avatarUrl": { "type": "string", "description": "Profile picture URL" },
+        "role": { "type": "string", "description": "Role or title in workspace" },
+        "plan": { "type": "string", "description": "Subscription tier" },
+        "createdAt": { "type": "string", "description": "ISO timestamp" }
+      },
+      "required": ["uid", "email"]
+    },
+    "NuvioDocument": {
+      "title": "NuvioDocument",
+      "description": "User private note or workspace document",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "description": "Document ID" },
+        "userId": { "type": "string", "description": "Owner user UID" },
+        "title": { "type": "string", "description": "Document title" },
+        "createdAt": { "type": "string", "description": "ISO timestamp" },
+        "updatedAt": { "type": "string", "description": "ISO timestamp" },
+        "isFavorite": { "type": "boolean", "description": "Favorite flag" },
+        "isArchived": { "type": "boolean", "description": "Archived flag" }
+      },
+      "required": ["id", "userId", "title"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "UserProfile",
+      "description": "Private user profiles accessed only by the account owner"
+    },
+    "/users/{userId}/documents/{docId}": {
+      "schema": "NuvioDocument",
+      "description": "User-specific private notes and documents"
+    }
+  }
+}

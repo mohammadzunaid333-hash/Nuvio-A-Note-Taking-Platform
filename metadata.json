@@ -1,0 +1,6 @@
+{
+  "name": "NUVIO — Next-Gen AI Workspace & Knowledge OS",
+  "description": "Unified AI workspace featuring document intelligence, visual mind maps, creative drawing studio, task planner, and AI research engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
