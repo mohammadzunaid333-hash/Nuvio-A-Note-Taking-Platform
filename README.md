@@ -28,8 +28,6 @@
 </p>
 
 ---
-⚡ NUVIO — AI-Powered Notes, Reimagined.
-
 <p align="center">
   <img src="assets/nuvio-banner.png" alt="NUVIO Project Banner" width="100%" />
 </p><h3 align="center">
